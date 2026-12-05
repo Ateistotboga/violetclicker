@@ -50,8 +50,8 @@ end
 
 ## Verification
 
-* **VirusTotal:** [1/65](YOUR_VIRUSTOTAL_LINK) *(single generic ML heuristic due to unsigned input simulation)*
-* **SHA-256 (`v1.0`):** `YOUR_SHA256_HASH`
+* **VirusTotal:** [1/65](https://www.virustotal.com/gui/file/adc81360af5de7f56dad2ab56d854669ddb6e8ac69c85bdf9c00117490d366c2/details) *(single generic ML heuristic due to unsigned input simulation)*
+* **SHA-256 (`v1.0`):** `adc81360af5de7f56dad2ab56d854669ddb6e8ac69c85bdf9c00117490d366c2`
 
 ## Contact
 
